@@ -1,0 +1,84 @@
+# Jishnu D | Developer Portfolio
+
+A premium, responsive developer portfolio built using HTML, CSS, and JavaScript. This portfolio showcases my projects, technical skills, experience, and professional journey with a focus on clean design, performance, and user experience.
+
+## Live Demo
+
+Coming Soon
+
+## Features
+
+- Premium minimalist interface
+- Fully responsive design
+- Smooth animations and transitions
+- Modern black-and-white aesthetic
+- Project showcase
+- Skills and technology stack
+- Experience section
+- Contact section
+- Optimized for performance and accessibility
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+## Project Structure
+
+```text
+Portfolio/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── assets/
+│   ├── images/
+│   └── icons/
+└── README.md
+```
+
+## About
+
+This portfolio represents my journey from Automobile Engineering to Software Development. It highlights my passion for building efficient, user-focused applications and continuously improving my skills in modern web development.
+
+## Sections
+
+- Home
+- About
+- Projects
+- Skills
+- Experience
+- Contact
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd portfolio
+```
+
+Open `index.html` in your preferred web browser.
+
+## Future Improvements
+
+- Project case studies
+- Live project demonstrations
+- Blog section
+- Enhanced animations
+- Performance improvements
+- Additional projects
+
+
+
+## License
+
+This project is licensed under the MIT License.
